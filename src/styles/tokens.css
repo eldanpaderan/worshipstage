@@ -1,0 +1,15 @@
+:root {
+  --bg: #0d0f1a;
+  --surface: #151933;
+  --surface-2: #1d2245;
+  --border: #2a3060;
+  --text: #eceef8;
+  --muted: #a3a9c9;
+  --accent: #f0b955;
+  --accent-ink: #1a1405;
+  --focus: #8fb4ff;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --radius: 10px;
+  --max: 66rem;
+}
