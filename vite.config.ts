@@ -17,7 +17,7 @@ function socialMeta(siteUrl: string | undefined): Plugin {
   };
 }
 
-export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, '.', 'VITE_');
-  return { plugins: [react(), socialMeta(env.VITE_SITE_URL)] };
-});
+export default defineConfig({
+  base: '/worshipstage/',
+  plugins: [react()],
+})
