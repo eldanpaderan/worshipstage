@@ -17,7 +17,12 @@ function socialMeta(siteUrl: string | undefined): Plugin {
   };
 }
 
-export default defineConfig({
-  base: '/worshipstage/',
-  plugins: [react()],
-})
+// GitHub Pages serves this project at https://eldanpaderan.github.io/worshipstage/
+// This is the only place the base path is set.
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, '.', 'VITE_');
+  return {
+    base: '/worshipstage/',
+    plugins: [react(), socialMeta(env.VITE_SITE_URL)],
+  };
+});
